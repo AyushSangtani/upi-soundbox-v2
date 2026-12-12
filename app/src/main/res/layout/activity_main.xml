@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6F9"
+    android:padding="14dp">
+
+    <!-- Top Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="UPI Soundbox V2"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A1C1E" />
+
+        <Button
+            android:id="@+id/btnTestVoice"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:text="Test Voice"
+            android:textSize="12sp"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Permission Alert Banner -->
+    <Button
+        android:id="@+id/btnEnablePermission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠️ Tap Here to Enable Notification Access"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Today's Total Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#1565C0"
+        android:padding="16dp"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TODAY'S RECEIVED TOTAL"
+            android:textColor="#BBDEFB"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTodayTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹0.00"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp" />
+
+        <CheckBox
+            android:id="@+id/cbAnnounceApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Speak App Name (e.g., on PhonePe / MobiKwik Wallet)"
+            android:textColor="#E3F2FD"
+            android:textSize="12sp"
+            android:checked="true" />
+    </LinearLayout>
+
+    <!-- App Filter Row -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnAppAll" android:layout_width="wrap_content" android:layout_height="36dp" android:text="All Apps" android:textSize="11sp" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAppPhonePe" android:layout_width="wrap_content" android:layout_height="36dp" android:text="PhonePe" android:textSize="11sp" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAppGPay" android:layout_width="wrap_content" android:layout_height="36dp" android:text="GPay" android:textSize="11sp" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAppPaytm" android:layout_width="wrap_content" android:layout_height="36dp" android:text="Paytm" android:textSize="11sp" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAppMobiKwik" android:layout_width="wrap_content" android:layout_height="36dp" android:text="MobiKwik" android:textSize="11sp" android:layout_marginEnd="6dp"/>
+            <Button android:id="@+id/btnAppWallet" android:layout_width="wrap_content" android:layout_height="36dp" android:text="MobiKwik Wallet" android:textSize="11sp"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- History Grouping Tabs: All / Date / Month / Year -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <Button android:id="@+id/btnTabAll" android:layout_width="0dp" android:layout_weight="1" android:layout_height="38dp" android:text="All Txns" android:textSize="11sp" android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnTabDate" android:layout_width="0dp" android:layout_weight="1" android:layout_height="38dp" android:text="Date-Wise" android:textSize="11sp" android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnTabMonth" android:layout_width="0dp" android:layout_weight="1" android:layout_height="38dp" android:text="Month-Wise" android:textSize="11sp" android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnTabYear" android:layout_width="0dp" android:layout_weight="1" android:layout_height="38dp" android:text="Year-Wise" android:textSize="11sp"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvSectionInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Showing: All Transactions"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#455A64"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Transaction / Summary List -->
+    <ListView
+        android:id="@+id/lvHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#CFD8DC"
+        android:dividerHeight="1dp"
+        android:background="#FFFFFF" />
+
+</LinearLayout>
